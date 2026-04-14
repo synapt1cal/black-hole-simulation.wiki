@@ -1,1 +1,1 @@
-Welcome to the black-hole-simulation wiki!
+Math and physics explained
